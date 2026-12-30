@@ -14,9 +14,12 @@
 Real-world lithium-ion battery monitors in electric vehicles and consumer electronics rely on low-cost sensors that often suffer from slow sampling rates and electrical noise. This applied mathematics research project tests how core **Calculus 1** operators behave when applied to **168 discharge cycles of NASA lithium-ion battery data (Cell B0005)** under degraded telemetry conditions.
 
 ## Honors Symposium Poster
-![Honors Research Poster](G.Venkataprasad Honors Poster.png)
+![Honors Research Poster](G.Venkataprasad%20Honors%20Poster.png)
+
+📄 **[Download Full-Resolution Honors Poster (PDF)](G.Venkataprasad%20Honors%20Poster%20(1).pdf)**
 
 ---
+
 
 ## Key Mathematical Findings
 * **Definite Integration Acts as a Natural Stabilizer:** Left, Right, and Trapezoidal Riemann sums ($L_n, R_n, T_n$) track total capacity fade ($1.86\text{ Ah} \to 1.30\text{ Ah}$) accurately. Under random current noise ($\pm 20\text{ mA}$), positive and negative errors cancel across summation, keeping error at just **0.002%** even up to **90-second** sampling intervals.
