@@ -6,7 +6,7 @@
 
 **Wake Technical Community College — Honors Program Research Project**  
 **Author:** Greesha Prasad  
-**Faculty Mentor:** Dr. Elisabeth Congdon  
+**Faculty Mentor:** Dr. Congdon  
 
 ---
 
@@ -14,7 +14,7 @@
 Real-world lithium-ion battery monitors in electric vehicles and consumer electronics rely on low-cost sensors that often suffer from slow sampling rates and electrical noise. This applied mathematics research project tests how core **Calculus 1** operators behave when applied to **168 discharge cycles of NASA lithium-ion battery data (Cell B0005)** under degraded telemetry conditions.
 
 ## Honors Symposium Poster
-![Honors Research Poster](Honors_Poster.png)
+![Honors Research Poster](G.Venkataprasad Honors Poster.png)
 
 ---
 
