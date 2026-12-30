@@ -11,8 +11,9 @@
 ---
 
 ## Overview
-Real-world lithium-ion battery monitors in electric vehicles and consumer electronics rely on low-cost sensors that often suffer from slow sampling rates and electrical noise. This applied mathematics research project tests how core **Calculus 1** operators behave when applied to **168 discharge cycles of NASA lithium-ion battery data (Cell B0005)** under degraded telemetry conditions.
+Accurate state-of-health (SoH) estimation in lithium-ion energy storage systems relies on translating continuous electrochemical relationships into discrete algorithms suitable for resource-constrained microcontrollers. However, the mathematical stability of these numerical operators diverges sharply when exposed to real-world sensor limitations.
 
+Using experimental telemetry from NASA's lithium-ion aging dataset (Cell B0005), this study benchmarks discrete Riemann integration against unregularized finite-difference differentiation under controlled sampling degradation and measurement noise. The accompanying notebook reproduces the full numerical stress-testing pipeline, illustrating the structural resilience of integral accumulation alongside the high-frequency ill-conditioning inherent to discrete differentiation.
 ## Honors Symposium Poster
 ![Honors Research Poster](G.Venkataprasad%20Honors%20Poster.png)
 
